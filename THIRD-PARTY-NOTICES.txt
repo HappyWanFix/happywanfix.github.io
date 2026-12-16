@@ -1,0 +1,7 @@
+HappyWan Fix 1.2 for Mac
+
+The disk image includes FFmpeg and ffprobe built with x264. The Third party/Media tools
+folder contains the corresponding source archives, build script and license texts.
+See README.txt in that folder for versions, upstream links and build instructions.
+
+Python and PyInstaller notices are also included under Third party.
